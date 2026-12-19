@@ -1,0 +1,2 @@
+Bot: Hi there! I'm your ADHD Assistant. How can I help you today?
+Bot: Chat uploaded to assets\chat_2025-05-22_23-17.txt

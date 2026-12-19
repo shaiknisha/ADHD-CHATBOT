@@ -1,0 +1,8 @@
+Bot: Hi there! I'm your ADHD Assistant. How can I help you today?
+Bot: Chat uploaded. Share this link to view the chat: file:///c:/Users/frootie/OneDrive/Documents/Projects/adhd/assets/chat_2025-05-22_23-32.txt
+You: what is adhd
+Bot: Attention-Deficit / Hyperactivity Disorder (ADHD) is a neurodevelopmental condition that affects people's behavior in that they can have difficulty paying attention and controlling their impulsive behaviors. It's believed to be caused by a mix of genetic and environmental factors.
+
+If you suspect you have ADHD, it's important to recognize that it's nothing to be ashamed of, and you should consult a healthcare professional, who can provide a diagnosis and support you with strategies and treatments to help you manage your symptoms.
+
+Remember, the first step is to acknowledge your challenges and desire for change, which you've already begun by asking about ADHD.
